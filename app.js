@@ -187,3 +187,6 @@
   window.initSite = function () { globes = []; y0 = window.scrollY; kit(); test(); esim(); prises(); $$('[data-globe]').forEach(globe) };
   if (document.querySelector('main')) window.initSite();
 })();
+
+/* Cloudflare Web Analytics (sans cookie) */
+(function () { var s = document.createElement('script'); s.type = 'module'; s.src = 'https://static.cloudflareinsights.com/beacon.min.js'; s.setAttribute('data-cf-beacon', '{"token": "429ed32ed7e5409ea192fa3c6ae38b91"}'); document.head.appendChild(s); })();

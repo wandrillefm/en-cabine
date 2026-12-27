@@ -15,7 +15,7 @@
   });
   document.addEventListener('submit', function (ev) {
     var f = ev.target; if (!f.dataset.mail) return; ev.preventDefault();
-    mail(f.dataset.mail, f.dataset.sujet, $$('label', f).map(function (l) { return $('span', l).textContent + ' : ' + $('input,textarea', l).value }).join('\n'));
+    var m = $('textarea', f); mail(f.dataset.mail, f.dataset.sujet, m ? m.value : '');
   });
 
   // Listes déroulantes maison ; sans JavaScript, le menu du navigateur reste en place
